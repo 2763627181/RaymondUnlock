@@ -103,7 +103,7 @@ export function Footer({
 
       <div className="border-t border-white/10">
         <Container className="flex flex-col items-center justify-between gap-2 py-5 text-xs text-white/60 sm:flex-row">
-          <p>© {new Date().getFullYear()} Raymond Unlock. Todos los derechos reservados.</p>
+          <p>© {new Date().getFullYear()} Raymond Unlock. Todos los derechos reservados. · Hecho por <a href="https://williamsdevs.app" target="_blank" rel="noopener" style={{ color: "inherit", textDecoration: "underline", textUnderlineOffset: "2px" }}>WilliamsDevs</a></p>
           <p>Santo Domingo, Distrito Nacional, República Dominicana</p>
         </Container>
       </div>
